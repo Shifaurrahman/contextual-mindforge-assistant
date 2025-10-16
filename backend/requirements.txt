@@ -1,0 +1,5 @@
+typer[all]==0.7.0
+sentence-transformers==2.7.0
+spacy==3.7.5
+dateparser==1.2.0
+numpy==1.26.4
